@@ -92,6 +92,9 @@
     "uuid": "^11.1.1",
     "ajv": "^8.18.0",
     "react-router": "^7.18.5",
-    "react-router-dom": "^7.18.5"
+    "react-router-dom": "^7.18.5",
+    "@medusajs/cloud": {
+      "dompurify": "3.5.0"
+    }
   }
 }
